@@ -45,7 +45,7 @@ Add or remove tools to match the software you actually use:
 
 ## Connect With Me
 
-- **GitHub:** [@fazalhdi18](https://github.com/fazalhai18)
+- **GitHub:** [@fazalhadi18](https://github.com/fazalhadi18)
 - **Instagram:** [Add your Instagram link]
 - **Portfolio / Showreel:** [Add your portfolio or showreel link]
 - **Email:** [Add your professional email]
